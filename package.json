@@ -1,0 +1,19 @@
+{
+  "name": "near-discord-monitor",
+  "version": "1.0.0",
+  "description": "Discord bot for monitoring NEAR Protocol - price, wallets, transactions, validators",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.0",
+    "near-api-js": "^4.0.0",
+    "better-sqlite3": "^11.0.0",
+    "node-fetch": "^3.3.0",
+    "dotenv": "^16.3.0"
+  },
+  "keywords": ["near", "discord", "monitor", "blockchain", "bot"],
+  "license": "MIT"
+}
